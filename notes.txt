@@ -1,0 +1,32 @@
+Project structure:
+e-commerce-chatbot
+├── app/
+│   ├── resources/
+│   	 ├── architecture-diagram.png
+│   	 ├── architecture.excalidraw
+│   	 ├── ecommerce_data_final.csv
+│   	 ├── faq_data.csv
+│   ├── .env
+│   ├── build_vectors.py
+│   ├── compare.py
+│   ├── db.sqlite
+│   ├── faq.py
+│   ├── main.py
+│   ├── image_search.py
+│   ├── product_cards.py
+│   ├── product_qa.py
+│   ├── recommend.py
+│   ├── result_context.py
+│   ├── router.py
+│   ├── smalltalk.py
+│   ├── sql.py
+├── web-scraping/
+│   ├── csv_to_sqlite.py
+│   ├── duplicate_products.csv
+│   ├── flipkart_data_extraction.ipynb
+│   ├── run_scrape.sh
+│   ├── scrape_flipkart.py
+│   ├── flipkart_product_data.csv
+│   ├── flipkart_product_links.csv
+│   ├── unavailable_products.csv
+├── requirements.txt
